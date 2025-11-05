@@ -1,0 +1,144 @@
+/* Professional Portfolio - Blue/Grey theme */
+
+:root {
+  --primary: #1e40af;      /* Deep Professional Blue */
+  --secondary: #2563eb;    /* Accent Blue */
+  --bg-light: #f9fafb;     /* Light Background */
+  --text-dark: #1e293b;    /* Dark Text */
+  --muted: #475569;        /* Muted Grey */
+  --white: #ffffff;
+  --radius: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  background: var(--secondary);
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  font-weight: bold;
+  color: white;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.cta {
+  background: var(--secondary);
+  color: var(--white);
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.hero {
+  background: var(--white);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.highlight {
+  color: var(--secondary);
+}
+
+.section, h3 {
+  margin-top: 40px;
+}
+
+.card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  background: var(--secondary);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.btn {
+  background: var(--primary);
+  color: var(--white);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  margin-right: 10px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: var(--secondary);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  font-family: inherit;
+  margin-bottom: 10px;
+}
+
+button.cta {
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  background: var(--primary);
+  color: var(--white);
+  padding: 20px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav {
+    margin-top: 10px;
+  }
+}

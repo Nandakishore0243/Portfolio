@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>P. Nanda Kishore — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="fade-up">
+    <div class="brand">
+      <div class="logo">PORTFOLIO</div>
+      <div>
+        <h1>P. Nanda Kishore</h1>
+        <p>B.Tech Student • Web Developer • Problem Solver</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#contact">Hire Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <h2>Hi, I’m <span class="highlight">Nanda Kishore</span></h2>
+      <p>
+        A motivated B.Tech student at GITAM University, Hyderabad, with a solid foundation in C, Python, and web development (HTML, CSS). 
+        I’m passionate about creating clean and functional web interfaces and continuously improving my technical skills.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
+        <a class="btn" href="Resume.pdf" download>Download Resume</a>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3>Education</h3>
+      <div class="card">
+        <p><strong>B.Tech (Computer Science)</strong> — GITAM University, Hyderabad — <em>Expected 2027</em></p>
+        <p><strong>Intermediate</strong> — Sri Chaitanya Junior Kalasala, 2023</p>
+        <p><strong>SSC</strong> — Sri Chaitanya High School, 2021</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3>Technical Skills</h3>
+      <div class="card skills">
+        <div class="skill">C</div>
+        <div class="skill">Python</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">SQL (Basic)</div>
+        <div class="skill">MS Office</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3>Projects</h3>
+      <div class="card">
+        <p>
+          Created a responsive personal portfolio using HTML and CSS to display academic background, skills, and contact details.
+        </p>
+        <small>Technologies: HTML, CSS</small>
+      </div>
+    </section>
+
+    <section id="extras">
+      <h3>Extracurricular activities</h3>
+      <div class="card">
+        <ul>
+          <li>Internet research & document formatting</li>
+          <li>Sports: Table Tennis, Badminton</li>
+          <li>Hobbies: Reading and Writing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:nandakishore.puttoju@gmail.com">nandakishore.puttoju@gmail.com</a></p>
+        <p><strong>Phone:</strong> +91-8125807551</p>
+        <p>
+          <strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/nanda-kishore-puttoju-3b144a302/" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/nanda-kishore-puttoju-3b144a302
+          </a>
+        </p>
+
+        <form onsubmit="handleSubmit(event)">
+          <input id="name" type="text" placeholder="Your Name" required />
+          <input id="email" type="email" placeholder="Your Email" required />
+          <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="cta">Send Message</button>
+          <p id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 P. Nanda Kishore — Designed with clarity and professionalism.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
